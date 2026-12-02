@@ -2,6 +2,7 @@
   "name": "civic-ai",
   "private": true,
   "version": "1.0.0",
+  "author": "navin",
   "type": "module",
   "scripts": {
     "dev": "vite",
